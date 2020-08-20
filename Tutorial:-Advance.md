@@ -12,8 +12,8 @@ Good resources for python:
 You will also need to clone/download this repository [how-to-clone-a-repository](https://help.github.com/en/github/creating-cloning-and-archiving-repositories/cloning-a-repository)
 
 # Multi-objective - Kursawe Function
-[What is a Kursawe Function](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.711.6799&rep=rep1&type=pdf)
-[what the optimized shape looks like](https://gitlab.grc.nasa.gov/lte-turbo/glennopt/-/wikis/Tutorial:-Advance)
+[What is a Kursawe Function](https://github.com/nasa/GlennOPT/blob/master/images/7-Figure8-1.png?raw=true)
+
 
 ## Installing GlennOPT
 This is not needed to run the test code! Do this only if you really want to.
