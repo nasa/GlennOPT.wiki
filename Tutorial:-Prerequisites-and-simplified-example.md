@@ -13,15 +13,15 @@ You will also need to clone/download this repository [how-to-clone-a-repository]
 
 # Multi-objective - Kursawe Function
 [What is a Kursawe Function](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.711.6799&rep=rep1&type=pdf)
-[what the optimized shape looks like](https://gitlab.grc.nasa.gov/lte-turbo/glennopt/-/wikis/Tutorial:-Advance)
+[what the optimized shape looks like](https://www.github.com/nasa/glennopt/-/wikis/Tutorial:-Advance)
 
 ## Installing GlennOPT
 This is not needed to run the test code! Do this only if you really want to.
 
-Navigate to the main folder v1.0\glennopt and run this command in terminal `python setup.py install`
+Navigate to the main folder glennopt and run this command in terminal `python setup.py install`
 
 ## Serial Code
-### Step 1 (Easy mode): Navigate to v1.0\glennopt\test_functions\KUR\serial 
+### Step 1 (Easy mode): Navigate to glennopt\test_functions\KUR\serial 
 Run the code optimization_setup.py `python optimization_setup.py` 
 
 
