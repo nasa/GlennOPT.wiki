@@ -13,7 +13,7 @@ You will also need to clone/download this repository [how-to-clone-a-repository]
 
 # Multi-objective - Kursawe Function
 [What is a Kursawe Function](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.711.6799&rep=rep1&type=pdf)
-[what the optimized shape looks like](https://www.github.com/nasa/glennopt/-/wikis/Tutorial:-Advance)
+[what the optimized shape looks like](https://github.com/nasa/GlennOPT/blob/master/images/7-Figure8-1.png?raw=true)
 
 ## Installing GlennOPT
 This is not needed to run the test code! Do this only if you really want to.
