@@ -18,10 +18,10 @@ You will also need to clone/download this repository [how-to-clone-a-repository]
 ## Installing GlennOPT
 This is not needed to run the test code! Do this only if you really want to.
 
-Navigate to the main folder v1.0\glennopt and run this command in terminal `python setup.py install`
+Navigate to the main folder glennopt and run this command in terminal `python setup.py install` or go do a `pip install glennopt`
 
 ## Serial Code
-### Step 1 (Easy mode): Navigate to v1.0\glennopt\test_functions\KUR\serial 
+### Step 1 (Easy mode): Navigate to glennopt\test_functions\KUR\serial 
 Run the code optimization_setup.py `python optimization_setup.py` 
 
 
